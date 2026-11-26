@@ -1,0 +1,26 @@
+# Dependencias y entornos
+node_modules/
+.env
+.env.local
+.env.*.local
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Compilados y logs
+dist/
+build/
+*.log
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Herramientas locales
+.gemini/
+.claude/
+.agents/
+.codex/
