@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 use App\Controllers\AuthController;
 use App\Controllers\HomeController;
+use App\Controllers\OdontologoController;
 use App\Core\Config;
 use App\Core\Router;
 use App\Core\Sesion;
@@ -46,6 +47,13 @@ try {
     $r->agregar('POST', '/login',  AuthController::class, 'ingresar',   null);
     $r->agregar('POST', '/logout', AuthController::class, 'salir');
     $r->agregar('GET',  '/',       HomeController::class, 'inicio');
+    $r->agregar(
+    'GET',
+    '/odontologos',
+    OdontologoController::class,
+    'listar',
+    ['administrador']
+);
 
     $r->despachar($_SERVER['REQUEST_METHOD'], $_SERVER['REQUEST_URI']);
 } catch (ValidacionException | ReglaNegocioException | NoAutorizadoException | NoEncontradoException $e) {
