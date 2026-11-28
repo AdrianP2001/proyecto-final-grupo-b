@@ -54,6 +54,22 @@ try {
     'listar',
     ['administrador']
 );
+$r->agregar(
+    'GET',
+    '/odontologos/nuevo',
+    OdontologoController::class,
+    'nuevo',
+    ['administrador']
+);
+
+$r->agregar(
+    'POST',
+    '/odontologos/guardar',
+    OdontologoController::class,
+    'guardar',
+    ['administrador']
+);
+
 
     $r->despachar($_SERVER['REQUEST_METHOD'], $_SERVER['REQUEST_URI']);
 } catch (ValidacionException | ReglaNegocioException | NoAutorizadoException | NoEncontradoException $e) {

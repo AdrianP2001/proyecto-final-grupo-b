@@ -19,4 +19,40 @@ final class OdontologoController
             ]
         );
     }
+
+    public function nuevo(): void
+{
+    Vista::render(
+        'odontologos/formulario',
+        [
+            'odontologo' => null,
+            'error' => null
+        ]
+    );
+}
+
+public function guardar(): void
+{
+    try {
+
+        (new OdontologoService())->guardar(
+            (string)($_POST['nombres'] ?? ''),
+            (string)($_POST['apellidos'] ?? ''),
+            (string)($_POST['especialidad'] ?? '')
+        );
+
+        Vista::redirigir('/odontologos');
+
+    } catch (\Throwable $e) {
+
+        Vista::render(
+            'odontologos/formulario',
+            [
+                'odontologo' => null,
+                'error' => $e->getMessage()
+            ],
+            422
+        );
+    }
+}
 }

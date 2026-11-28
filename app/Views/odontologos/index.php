@@ -4,6 +4,15 @@
     Gestión de Odontólogos
 </h1>
 
+<a
+    href="/odontologos/nuevo"
+    class="btn btn-success mb-3">
+
+    Nuevo Odontólogo
+
+</a>
+
+
 <table class="table table-bordered table-striped">
     <thead>
         <tr>

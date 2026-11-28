@@ -32,4 +32,26 @@ final class OdontologoRepository
 
         return $st->fetch() ?: null;
     }
+
+    public function crear(
+    string $nombres,
+    string $apellidos,
+    string $especialidad
+): int {
+
+    $st = Database::conexion()->prepare(
+        "INSERT INTO odontologos
+        (nombres, apellidos, especialidad)
+        VALUES
+        (:n, :a, :e)"
+    );
+
+    $st->execute([
+        ':n' => $nombres,
+        ':a' => $apellidos,
+        ':e' => $especialidad
+    ]);
+
+    return (int) Database::conexion()->lastInsertId();
+    }
 }
