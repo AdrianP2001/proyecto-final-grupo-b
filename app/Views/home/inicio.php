@@ -12,7 +12,7 @@ $menu = [
       <div class="col-sm-6 col-lg-3">
         <div class="card h-100 text-center"><div class="card-body">
           <h2 class="h5"><?= Vista::e($titulo) ?></h2>
-          <span class="badge text-bg-secondary">Próximamente</span>
+          <a href="<?= Vista::e($ruta) ?>"class="btn btn-primary">Abrir</a>
         </div></div>
       </div>
     <?php endif; ?>
