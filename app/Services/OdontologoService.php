@@ -58,4 +58,50 @@ final class OdontologoService
     {
         return $this->odontologos->buscarPorId($id);
     }
+
+    public function actualizar(
+    int $id,
+    string $nombres,
+    string $apellidos,
+    string $especialidad
+): void {
+
+    $nombres = trim($nombres);
+    $apellidos = trim($apellidos);
+    $especialidad = trim($especialidad);
+
+    if ($nombres === '') {
+        throw new ValidacionException(
+            'Debe ingresar los nombres.'
+        );
+    }
+
+    if ($apellidos === '') {
+        throw new ValidacionException(
+            'Debe ingresar los apellidos.'
+        );
+    }
+
+    if ($especialidad === '') {
+        throw new ValidacionException(
+            'Debe ingresar la especialidad.'
+        );
+    }
+
+    $this->odontologos->actualizar(
+        $id,
+        $nombres,
+        $apellidos,
+        $especialidad
+    );
+    }
+    
+    public function cambiarEstado(
+    int $id,
+    bool $activo
+): void {
+
+    $this->odontologos
+        ->cambiarEstado($id, $activo);
+}
 }

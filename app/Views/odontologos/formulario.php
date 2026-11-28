@@ -3,23 +3,44 @@
 use App\Core\Csrf;
 use App\Core\Vista;
 
+$editando = $odontologo !== null;
+
 ?>
 
 <h1 class="h4 mb-4">
-    Nuevo Odontólogo
+
+    <?= $editando
+        ? 'Editar Odontólogo'
+        : 'Nuevo Odontólogo' ?>
+
 </h1>
 
 <?php if (!empty($error)): ?>
 
 <div class="alert alert-danger">
+
     <?= Vista::e($error) ?>
+
 </div>
 
 <?php endif; ?>
 
-<form method="post" action="/odontologos/guardar">
+<form
+    method="post"
+    action="<?= $editando
+        ? '/odontologos/actualizar'
+        : '/odontologos/guardar' ?>">
 
     <?= Csrf::campo() ?>
+
+    <?php if ($editando): ?>
+
+        <input
+            type="hidden"
+            name="id"
+            value="<?= (int)$odontologo['id'] ?>">
+
+    <?php endif; ?>
 
     <div class="mb-3">
 
@@ -31,7 +52,8 @@ use App\Core\Vista;
             type="text"
             name="nombres"
             class="form-control"
-            required>
+            required
+            value="<?= Vista::e($odontologo['nombres'] ?? '') ?>">
 
     </div>
 
@@ -45,7 +67,8 @@ use App\Core\Vista;
             type="text"
             name="apellidos"
             class="form-control"
-            required>
+            required
+            value="<?= Vista::e($odontologo['apellidos'] ?? '') ?>">
 
     </div>
 
@@ -59,18 +82,25 @@ use App\Core\Vista;
             type="text"
             name="especialidad"
             class="form-control"
-            required>
+            required
+            value="<?= Vista::e($odontologo['especialidad'] ?? '') ?>">
 
     </div>
 
     <button class="btn btn-success">
-        Guardar
+
+        <?= $editando
+            ? 'Actualizar'
+            : 'Guardar' ?>
+
     </button>
 
     <a
         href="/odontologos"
         class="btn btn-secondary">
+
         Cancelar
+
     </a>
 
 </form>

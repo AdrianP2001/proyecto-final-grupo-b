@@ -21,6 +21,8 @@
             <th>Apellidos</th>
             <th>Especialidad</th>
             <th>Estado</th>
+            <th>Acciones</th>
+
         </tr>
     </thead>
 
@@ -40,6 +42,67 @@
             <td>
                 <?= $o['activo'] ? 'Activo' : 'Inactivo' ?>
             </td>
+            <td>
+
+            <a
+                href="/odontologos/editar?id=<?= (int)$o['id'] ?>"
+                class="btn btn-warning btn-sm">
+
+                Editar
+
+            </a>
+
+            <?php if ($o['activo']): ?>
+
+<form
+    method="post"
+    action="/odontologos/desactivar"
+    style="display:inline;">
+
+    <?= App\Core\Csrf::campo() ?>
+
+    <input
+        type="hidden"
+        name="id"
+        value="<?= (int)$o['id'] ?>">
+
+    <button
+        class="btn btn-danger btn-sm">
+
+        Desactivar
+
+    </button>
+
+</form>
+
+<?php else: ?>
+
+<form
+    method="post"
+    action="/odontologos/activar"
+    style="display:inline;">
+
+    <?= App\Core\Csrf::campo() ?>
+
+    <input
+        type="hidden"
+        name="id"
+        value="<?= (int)$o['id'] ?>">
+
+    <button
+        class="btn btn-success btn-sm">
+
+        Activar
+
+    </button>
+
+</form>
+
+<?php endif; ?>
+
+
+            </td>
+
 
         </tr>
 

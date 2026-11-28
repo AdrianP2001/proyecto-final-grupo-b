@@ -70,6 +70,38 @@ $r->agregar(
     ['administrador']
 );
 
+$r->agregar(
+    'GET',
+    '/odontologos/editar',
+    OdontologoController::class,
+    'editar',
+    ['administrador']
+);
+
+$r->agregar(
+    'POST',
+    '/odontologos/actualizar',
+    OdontologoController::class,
+    'actualizar',
+    ['administrador']
+);
+
+$r->agregar(
+    'POST',
+    '/odontologos/activar',
+    OdontologoController::class,
+    'activar',
+    ['administrador']
+);
+
+$r->agregar(
+    'POST',
+    '/odontologos/desactivar',
+    OdontologoController::class,
+    'desactivar',
+    ['administrador']
+);
+
 
     $r->despachar($_SERVER['REQUEST_METHOD'], $_SERVER['REQUEST_URI']);
 } catch (ValidacionException | ReglaNegocioException | NoAutorizadoException | NoEncontradoException $e) {
