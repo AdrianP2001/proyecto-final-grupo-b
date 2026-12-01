@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: app/Services/AuthService.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Reglas de negocio de autenticacion: valida campos vacios, comprueba el hash con password_verify, rechaza usuarios inactivos y no revela si el usuario existe.
+ */
 declare(strict_types=1);
 
 namespace App\Services;

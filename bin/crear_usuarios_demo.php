@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: bin/crear_usuarios_demo.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Script de consola: crea los usuarios de demostracion (admin, recepcion, odontologo1) con la clave DEMO_PASS del archivo .env.
+ */
 declare(strict_types=1);
 
 /**

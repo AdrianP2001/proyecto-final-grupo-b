@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: app/Core/Router.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Enrutador: registra rutas (metodo, URL, controlador, accion, roles) y despacha la peticion; exige sesion y permiso por rol, y token CSRF en POST.
+ */
 declare(strict_types=1);
 
 namespace App\Core;

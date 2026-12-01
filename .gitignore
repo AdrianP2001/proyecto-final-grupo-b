@@ -1,3 +1,9 @@
+# =============================================================
+# Archivo: .gitignore
+# Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+# Descripcion: Excluye del control de versiones el archivo .env, dependencias vendor/, logs y configuraciones de editores (.idea, .vscode).
+# =============================================================
+
 .env
 vendor/
 *.log

@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: config/config.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Arreglo de configuracion: credenciales de la base de datos, bandera de depuracion, zona horaria y ruta del archivo de errores storage/errores.log.
+ */
 declare(strict_types=1);
 
 return [

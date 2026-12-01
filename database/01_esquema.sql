@@ -1,3 +1,9 @@
+-- =============================================================
+-- Archivo: database/01_esquema.sql
+-- Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+-- Descripcion: Esquema MySQL 8.4 (InnoDB, utf8mb4): tablas roles, usuarios, pacientes, odontologos, horarios, citas e historial_citas, con claves foraneas, indices y restricciones CHECK; inserta los tres roles base.
+-- =============================================================
+
 -- Sistema de Gestión de Citas Odontológicas
 -- Esquema MySQL 8.4 (InnoDB, utf8mb4). Se ejecuta solo la primera vez que se crea el contenedor.
 SET NAMES utf8mb4;

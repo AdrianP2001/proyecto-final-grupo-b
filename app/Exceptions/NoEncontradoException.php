@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: app/Exceptions/NoEncontradoException.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Excepcion HTTP 404: la ruta o el registro solicitado no existe.
+ */
 declare(strict_types=1);
 
 namespace App\Exceptions;

@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: app/Core/Database.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Conexion PDO singleton a MySQL: utf8mb4, modo de excepcion, fetch asociativo y zona horaria -05:00.
+ */
 declare(strict_types=1);
 
 namespace App\Core;

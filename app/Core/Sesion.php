@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: app/Core/Sesion.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Gestion de sesiones PHP seguras: inicio con cookie HttpOnly, login, logout, consulta del usuario activo y mensajes flash entre paginas.
+ */
 declare(strict_types=1);
 
 namespace App\Core;

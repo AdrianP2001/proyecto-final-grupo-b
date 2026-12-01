@@ -1,3 +1,9 @@
+# =============================================================
+# Archivo: Dockerfile
+# Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+# Descripcion: Imagen del servicio web php:8.4-apache; instala pdo y pdo_mysql, activa rewrite y headers, fija la zona horaria America/Guayaquil y copia la configuracion de Apache.
+# =============================================================
+
 FROM php:8.4-apache
 
 RUN docker-php-ext-install pdo pdo_mysql \

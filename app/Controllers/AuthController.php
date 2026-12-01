@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: app/Controllers/AuthController.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Controlador de seguridad (CU-01): muestra el formulario de ingreso, procesa las credenciales y cierra la sesion.
+ */
 declare(strict_types=1);
 
 namespace App\Controllers;

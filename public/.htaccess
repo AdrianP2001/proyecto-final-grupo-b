@@ -1,3 +1,9 @@
+# =============================================================
+# Archivo: public/.htaccess
+# Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+# Descripcion: Reescritura de Apache: todas las peticiones a archivos o directorios inexistentes se envian a public/index.php manteniendo los parametros de la URL.
+# =============================================================
+
 RewriteEngine On
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d

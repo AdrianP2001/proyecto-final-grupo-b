@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: app/Repositories/OdontologoRepository.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Acceso a datos de la tabla odontologos: listar ordenado, buscar por id, crear, actualizar y cambiar el estado activo; consultas preparadas con parametros; el booleano se envia como 1 o 0.
+ */
 declare(strict_types=1);
 
 namespace App\Repositories;

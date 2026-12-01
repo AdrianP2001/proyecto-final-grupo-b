@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: app/Exceptions/ReglaNegocioException.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Excepcion HTTP 409: se viola una regla de negocio del sistema.
+ */
 declare(strict_types=1);
 
 namespace App\Exceptions;

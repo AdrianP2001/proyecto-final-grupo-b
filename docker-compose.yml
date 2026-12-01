@@ -1,3 +1,9 @@
+# =============================================================
+# Archivo: docker-compose.yml
+# Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+# Descripcion: Orquestacion Docker Compose: servicio web (PHP 8.4 + Apache, puerto 8080), servicio db (MySQL 8.4, puerto 3307) con volumen persistente, y phpMyAdmin (puerto 8081).
+# =============================================================
+
 services:
   web:
     build: .

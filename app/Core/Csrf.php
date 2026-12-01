@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: app/Core/Csrf.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Proteccion CSRF: genera un token aleatorio por sesion, lo imprime como campo oculto en el formulario y lo verifica en cada peticion POST.
+ */
 declare(strict_types=1);
 
 namespace App\Core;

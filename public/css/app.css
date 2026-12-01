@@ -1,1 +1,7 @@
+/* =============================================================
+   Archivo: public/css/app.css
+   Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+   Descripcion: Estilos complementarios de Bootstrap 5.3 (borde redondeado de tarjetas).
+   ============================================================= */
+
 .card { border-radius: .75rem; }

@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: app/Exceptions/NoAutorizadoException.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Excepcion HTTP 403: hay sesion pero el rol no tiene permiso para la accion.
+ */
 declare(strict_types=1);
 
 namespace App\Exceptions;

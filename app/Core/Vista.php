@@ -1,4 +1,10 @@
 <?php
+
+/**
+ * Archivo: app/Core/Vista.php
+ * Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+ * Descripcion: Capa de presentacion: escapa texto con htmlspecialchars (Vista::e), renderiza una vista dentro del layout base y ejecuta redirecciones HTTP.
+ */
 declare(strict_types=1);
 
 namespace App\Core;

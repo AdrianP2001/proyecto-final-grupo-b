@@ -1,3 +1,9 @@
+-- =============================================================
+-- Archivo: database/02_datos_demo.sql
+-- Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+-- Descripcion: Datos de demostracion: 3 pacientes, 2 odontologos y sus horarios de lunes a viernes (08:00-12:00 y 14:00-17:00).
+-- =============================================================
+
 -- Datos de demostración (sin usuarios: se crean con bin/crear_usuarios_demo.php)
 SET NAMES utf8mb4;
 

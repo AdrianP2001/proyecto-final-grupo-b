@@ -1,4 +1,4 @@
-<?php use App\Core\Vista; use App\Core\Csrf; ?>
+<?php use App\Core\Vista; use App\Core\Csrf;  /* Archivo: app/Views/layout/base.php | Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software) | Descripcion: Plantilla maestra: barra de navegacion con usuario y rol, boton de cerrar sesion, avisos flash y zona para el contenido de cada vista. */ ?>
 <!DOCTYPE html>
 <html lang="es">
 <head>

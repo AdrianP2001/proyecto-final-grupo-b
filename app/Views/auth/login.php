@@ -1,4 +1,4 @@
-<?php use App\Core\Vista; use App\Core\Csrf; ?>
+<?php use App\Core\Vista; use App\Core\Csrf;  /* Archivo: app/Views/auth/login.php | Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software) | Descripcion: Vista del formulario de inicio de sesion con Bootstrap; incluye el campo oculto de token CSRF. */ ?>
 <div class="row justify-content-center">
   <div class="col-md-5 col-lg-4">
     <div class="card shadow-sm">
