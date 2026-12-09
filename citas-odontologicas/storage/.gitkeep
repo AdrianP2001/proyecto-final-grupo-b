@@ -1,0 +1,6 @@
+# =============================================================
+# Archivo: storage/.gitkeep
+# Proyecto: Sistema de Gestion de Citas Odontologicas - Grupo B (Construccion de Software)
+# Descripcion: Mantiene viva la carpeta storage/ en el repositorio; alli se escribe el archivo storage/errores.log en ejecucion.
+# =============================================================
+
