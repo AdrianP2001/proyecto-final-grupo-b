@@ -9,9 +9,9 @@ Proyecto de Construcción de Software (Universidad de Guayaquil). PHP 8.4 · MyS
 | Entorno Docker (web, MySQL, phpMyAdmin) | Hecho |
 | Esquema MySQL (7 tablas) y datos de demostración | Hecho |
 | M1 Inicio y cierre de sesión, roles, CSRF, excepciones | Hecho (falta probarlo) |
-| M1 Gestión de usuarios | Pendiente |
-| M2 Pacientes · M3 Odontólogos y horarios | Pendiente |
-| M4 Citas · M5 Agenda | Pendiente |
+| M1 Gestión de usuarios | Hecho |
+| M2 Pacientes · M3 Odontólogos y horarios | Hecho |
+| M4 Citas · M5 Agenda | Hecho |
 
 ## Manual de soporte (borrador)
 
